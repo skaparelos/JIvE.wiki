@@ -4,9 +4,9 @@ JIvE is an isometric game engine written in pure javascript. That means that you
 ## Where to start
 JIvE consists of a number of files. Files are divided in two categories: the game engine files and those that can be controlled by the user. These are:
 
-* ### userGame.js
+### userGame.js
 This is the file to put the game logic in.
-* ### configure.js
+### configure.js
 This is used to make configurations to the game engine, load levels and images.
-* ### index.html / style.css
+### index.html / style.css
 These two are used to create the user interface, menus, etc..
