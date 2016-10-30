@@ -10,3 +10,7 @@ This is the file to put the game logic in.
 This is used to make configurations to the game engine, load levels and images.
 ### index.html / style.css
 These two are used to create the user interface, menus, etc..
+
+
+# Initial Setup
+Before doing any of the following you should have downloaded the engine files or the minified file (not ready yet), and you should have a skeleton "userGame.js" file, along with a slightly preconfigured "configure.js" file.
