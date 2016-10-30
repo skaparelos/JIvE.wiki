@@ -48,4 +48,4 @@ const g_first_tileset_frames = {
 TODO
 
 ### Map Settings
-Maps work in layer fashion.
+Maps work in a layered fashion. TODO
