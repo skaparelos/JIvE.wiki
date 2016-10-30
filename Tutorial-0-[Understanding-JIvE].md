@@ -1,0 +1,1 @@
+In this tutorial we will explain how to use JIvE and the role of the two files: "configure.js" and "userGame.js"
