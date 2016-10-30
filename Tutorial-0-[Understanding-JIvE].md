@@ -44,6 +44,9 @@ const g_first_tileset_frames = {
 }
 ```
 
+The example code loads the following spritesheet:
+![spritesheet](https://github.com/skaparelos/JIvE/blob/master/examples/Example%201%20-%20Simple%20World/imgs/tileset.png)
+
 ### Building Settings
 TODO
 
