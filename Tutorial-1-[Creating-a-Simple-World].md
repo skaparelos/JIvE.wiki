@@ -4,6 +4,7 @@ In this tutorial we will load a very simple map with a menu (written in html/css
 Let's get started:
 
 Steps:
+
 1. Load the map
 
 2. Load the images
