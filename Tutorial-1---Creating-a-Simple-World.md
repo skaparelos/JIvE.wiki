@@ -1,0 +1,6 @@
+# Tutorial 1 - Creating a first world
+In this tutorial we will load a very simple map with a menu (written in html/css). We will be able to navigate the map, select tiles, and interact with the manu.
+
+Let's get started:
+
+## TODO
