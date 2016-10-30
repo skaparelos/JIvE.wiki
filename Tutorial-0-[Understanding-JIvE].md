@@ -45,5 +45,7 @@ const g_first_tileset_frames = {
 ```
 
 ### Building Settings
+TODO
 
 ### Map Settings
+Maps work in layer fashion.
