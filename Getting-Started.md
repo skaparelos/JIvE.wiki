@@ -13,4 +13,4 @@ These two are used to create the user interface, menus, etc..
 
 
 # Initial Setup
-Before doing any of the following you should have downloaded the engine files or the minified file (not ready yet), and you should have a skeleton "userGame.js" file, along with a slightly preconfigured "configure.js" file.
+Before doing any of the tutorials you should have downloaded the engine files or the minified file (not ready yet). Doing so you should have a skeleton "userGame.js" file, along with a slightly preconfigured "configure.js" file.
