@@ -6,7 +6,7 @@ https://github.com/skaparelos/JIvE/blob/master/etc/screenshots/4-mac_style_menu(
 
 Let's get started:
 
-Steps:
+The steps we will follow are the following:
 
 1. Load the map
 
@@ -17,3 +17,19 @@ Steps:
 4. Add HTML/css menu
 
 ## 1. Load the map
+We will load a square map, i.e. the number of tiles on each side are the same.
+We constructed this map using Tiled and had it exported to a csv file. (TODO tutorial)
+A csv file is of the following format:
+```
+1,1,1,1,1
+1,1,1,1,1
+....
+```
+
+Since we wanted to have a 2D array, we had to add brackets at the end of each line to make it look like this:
+```
+[1,1,1,1,1],
+[1,1,1,1,1],
+....
+```
+
