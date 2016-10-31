@@ -2,7 +2,7 @@
 In this tutorial we will load a very simple map with a menu (written in html/css). We will be able to navigate the map, select tiles, and interact with the menu.
 
 The final result will look like this: 
-https://github.com/skaparelos/JIvE/blob/master/etc/screenshots/4-mac_style_menu(using_css_and_DOM).png
+https://github.com/skaparelos/JIvE/blob/master/examples/Example%201%20-%20Simple%20World/imgs/end-result.png
 
 Let's get started:
 
